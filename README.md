@@ -2,7 +2,7 @@
 
 A desktop BMI calculator with a graphical interface, written in **C++** with **Raylib** on Linux.
 
-![BMI Calculator Screenshot](screenshot.png)
+![BMI Calculator Screenshot](bmi.png)
 
 ## Features
 
