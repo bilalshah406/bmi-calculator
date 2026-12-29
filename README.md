@@ -6,7 +6,7 @@ The application calculates BMI using weight and height, displays the BMI categor
 
 ## Screenshot
 
-![BMI Health Calculator](bmi.webp)
+![BMI Health Calculator](bmi.png)
 
 ## Features
 
